@@ -1,0 +1,13 @@
+key_columns:
+  - id
+legacy:
+  path: examples/data/legacy.csv
+  format: csv
+new:
+  path: examples/data/new.csv
+  format: csv
+ignore_columns: []
+tolerance:
+  absolute: 0.1
+  relative: 0.0
+output_dir: parity_reports
