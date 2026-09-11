@@ -1,7 +1,6 @@
 """Spark DataFrame comparison primitives."""
 
 from dataclasses import asdict, dataclass
-from decimal import Decimal
 from typing import Any
 
 from pyspark.sql import DataFrame, functions as F
@@ -77,8 +76,6 @@ def _is_numeric(data_type: Any) -> bool:
 def _json_value(value: Any) -> Any:
     if value is None or isinstance(value, (str, int, float, bool)):
         return value
-    if isinstance(value, Decimal):
-        return str(value)
     return str(value)
 
 
